@@ -1,0 +1,25 @@
+.Container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 7px;
+}
+
+.card {
+  border: 1px solid black;
+}
+
+.card img {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .Container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .Container {
+    grid-template-columns: 1fr;
+  }
+}
